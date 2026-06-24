@@ -1,0 +1,54 @@
+# Local IDE and editor files
+.vscode/
+.idea/
+.agents/
+.codex/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment and secrets
+.env
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Raw and large processed data
+data/raw/*
+data/processed/*
+
+# Keep data directory documentation
+!data/README.md
+
+# Published report copy
+docs/*
+!docs/工程实践报告.docx
+
+# Large archives and generated bundles
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# Large model binaries; keep JSON configuration files in models/
+models/*.pkl
+models/*.joblib
+models/*.npy
+models/*.npz
+models/*.gensim
+models/*.gensim.*
+!models/*.json
+
+# Common large binary artifacts
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin

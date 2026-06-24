@@ -1,0 +1,82 @@
+{
+  "review_count": {
+    "中文名称": "评论活跃度",
+    "类别": "活跃行为",
+    "log_transform": true
+  },
+  "avg_rating": {
+    "中文名称": "平均整体评分",
+    "类别": "评分习惯",
+    "log_transform": false
+  },
+  "rating_std": {
+    "中文名称": "评分波动程度",
+    "类别": "评分习惯",
+    "log_transform": false
+  },
+  "avg_taste_score": {
+    "中文名称": "平均味道评分",
+    "类别": "评分偏好",
+    "log_transform": false
+  },
+  "avg_environment_score": {
+    "中文名称": "平均环境评分",
+    "类别": "评分偏好",
+    "log_transform": false
+  },
+  "avg_service_score": {
+    "中文名称": "平均服务评分",
+    "类别": "评分偏好",
+    "log_transform": false
+  },
+  "merchant_count": {
+    "中文名称": "餐厅探索数量",
+    "类别": "消费行为",
+    "log_transform": true
+  },
+  "merchant_exploration_ratio": {
+    "中文名称": "餐厅探索比例",
+    "类别": "消费行为",
+    "log_transform": false
+  },
+  "avg_text_char_count": {
+    "中文名称": "平均评论长度",
+    "类别": "语言复杂度",
+    "log_transform": true
+  },
+  "avg_sentence_length": {
+    "中文名称": "平均句长",
+    "类别": "语言复杂度",
+    "log_transform": false
+  },
+  "avg_vocabulary_diversity": {
+    "中文名称": "平均词汇多样性",
+    "类别": "语言复杂度",
+    "log_transform": false
+  },
+  "avg_emotion_expression_ratio": {
+    "中文名称": "情绪表达倾向",
+    "类别": "表达风格",
+    "log_transform": false
+  },
+  "avg_network_expression_ratio": {
+    "中文名称": "网络化表达倾向",
+    "类别": "表达风格",
+    "log_transform": false
+  },
+  "favorite_food_review_ratio": {
+    "中文名称": "喜欢菜品填写比例",
+    "类别": "兴趣偏好",
+    "log_transform": false
+  },
+  "avg_thumbs_up": {
+    "中文名称": "平均获赞数量",
+    "类别": "互动表现",
+    "log_transform": true
+  },
+  "active_calendar_month_count": {
+    "中文名称": "活跃自然月数量",
+    "类别": "时间行为",
+    "log_transform": true
+  }
+}

@@ -1,0 +1,42 @@
+大众点评餐厅评论数据：原始数据审计报告
+========================================================================
+原始文件名：dianping_reviews.csv
+读取编码：gb18030
+总行数：467,455
+总列数：15
+完全重复行数：13,607
+
+字段名称：
+1. Review_ID
+2. Merchant
+3. Rating
+4. Score_taste
+5. Score_environment
+6. Score_service
+7. Price_per_person
+8. Time
+9. Num_thumbs_up
+10. Num_ response
+11. Content_review
+12. Reviewer
+13. Reviewer_value
+14. Reviewer_rank
+15. Favorite_foods
+
+字段质量报告：
+              字段名   数据类型   非空数量   缺失数量  缺失率(%)  唯一值数量                                                                                                  示例值
+   Favorite_foods object  55417 412038   88.14  25880                                                                                          干炒牛河 炳胜荔枝鸡 
+         Merchant object 467455      0    0.00    206                                                                                          炳胜品味(珠江新城店)
+        Review_ID  int64 467455      0    0.00 453848                                                                                            377313283
+      Score_taste object 467455      0    0.00      9                                                                                                    3
+Score_environment object 467455      0    0.00      8                                                                                                    3
+    Score_service object 467455      0    0.00      6                                                                                                    2
+           Rating  int64 467455      0    0.00      5                                                                                                    3
+ Price_per_person object 467455      0    0.00    597                                                                                                    空
+             Time object 467455      0    0.00   3022                                                                                               10月23日
+    Num_ response  int64 467455      0    0.00     39                                                                                                    1
+    Num_thumbs_up  int64 467455      0    0.00    135                                                                                                    2
+   Content_review object 467447      8    0.00 453825 来广州出差，住在附近的康莱德酒店，晚上开完会就慕名而来，大概七点四十分的样子到的，人还有很多。刚入座，服务员就热情地让我点各种前菜，什么黄瓜，目前，凤爪啥的，我们都很不钟意，他们就臭着脸走了，后面的服
+         Reviewer object 467455      0    0.00 294087                                                                                              胖子界的瘦子吴
+   Reviewer_value  int64 467455      0    0.00      8                                                                                                    5
+    Reviewer_rank  int64 467455      0    0.00      2                                                                                                    1

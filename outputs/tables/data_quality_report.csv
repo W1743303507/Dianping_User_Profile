@@ -1,0 +1,16 @@
+﻿字段名,数据类型,非空数量,缺失数量,缺失率(%),唯一值数量,示例值
+Favorite_foods,object,55417,412038,88.14,25880, 干炒牛河 炳胜荔枝鸡 
+Merchant,object,467455,0,0.0,206,炳胜品味(珠江新城店)
+Review_ID,int64,467455,0,0.0,453848,377313283
+Score_taste,object,467455,0,0.0,9,3
+Score_environment,object,467455,0,0.0,8,3
+Score_service,object,467455,0,0.0,6,2
+Rating,int64,467455,0,0.0,5,3
+Price_per_person,object,467455,0,0.0,597,空
+Time,object,467455,0,0.0,3022,10月23日
+Num_ response,int64,467455,0,0.0,39,1
+Num_thumbs_up,int64,467455,0,0.0,135,2
+Content_review,object,467447,8,0.0,453825,来广州出差，住在附近的康莱德酒店，晚上开完会就慕名而来，大概七点四十分的样子到的，人还有很多。刚入座，服务员就热情地让我点各种前菜，什么黄瓜，目前，凤爪啥的，我们都很不钟意，他们就臭着脸走了，后面的服
+Reviewer,object,467455,0,0.0,294087,胖子界的瘦子吴
+Reviewer_value,int64,467455,0,0.0,8,5
+Reviewer_rank,int64,467455,0,0.0,2,1

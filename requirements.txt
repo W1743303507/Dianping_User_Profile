@@ -1,0 +1,15 @@
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.9
+scikit-learn==1.7.2
+jieba==0.42.1
+gensim==4.4.0
+streamlit==1.58.0
+plotly==6.8.0
+wordcloud==1.9.6
+openpyxl==3.1.5
+chardet==7.4.3
+tqdm==4.68.3
+joblib==1.5.3
+scipy==1.15.3
+pyLDAvis==3.4.1

@@ -1,0 +1,17 @@
+﻿特征名称,中文名称,是否对数变换,缩尾下界（1%分位）,缩尾上界（99%分位）
+review_count,评论活跃度,是,1.3862943611198906,2.833213344056216
+avg_rating,平均整体评分,否,2.6,5.0
+rating_std,评分波动程度,否,0.0,2.0816659994661326
+avg_taste_score,平均味道评分,否,1.6,4.0
+avg_environment_score,平均环境评分,否,1.5,4.0
+avg_service_score,平均服务评分,否,1.25,4.0
+merchant_count,餐厅探索数量,是,1.3862943611198906,2.833213344056216
+merchant_exploration_ratio,餐厅探索比例,否,1.0,1.0
+avg_text_char_count,平均评论长度,是,2.833213344056216,6.026711005449326
+avg_sentence_length,平均句长,否,9.301388888888889,148.22095959595958
+avg_vocabulary_diversity,平均词汇多样性,否,0.7002723333582326,1.0
+avg_emotion_expression_ratio,情绪表达倾向,否,0.0037416239158466497,0.2026640675763482
+avg_network_expression_ratio,网络化表达倾向,否,0.0,0.0333333333333333
+favorite_food_review_ratio,喜欢菜品填写比例,否,0.0,1.0
+avg_thumbs_up,平均获赞数量,是,0.0,1.791759469228055
+active_calendar_month_count,活跃自然月数量,是,0.0,2.302585092994046

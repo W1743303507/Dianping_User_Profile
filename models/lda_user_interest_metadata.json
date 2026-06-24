@@ -1,0 +1,14 @@
+{
+  "recommended_topic_count": 4,
+  "random_state": 42,
+  "sampled_document_count": 27647,
+  "dictionary_size": 8099,
+  "final_coherence_score": 0.438525,
+  "final_log_perplexity": -7.818486,
+  "topic_candidates": [
+    4,
+    5,
+    6
+  ],
+  "max_documents_per_cluster": 8000
+}
